@@ -1,6 +1,14 @@
-# Portfólio — João Victor de Lima
+# Portfólio — João Victor de Lima Pereira
 
-Site estático em português, preparado para GitHub Pages. Desenvolvido com HTML, CSS e JavaScript, sem dependências de build.
+Site estático em português, preparado para GitHub Pages. Desenvolvido com HTML, CSS e JavaScript, sem dependências de build. Apresenta competências em dados, backend, IA aplicada e qualidade de software, com destaque inicial para coleta, integração e tratamento de dados.
+
+## Conteúdo
+
+- Apresentação profissional e competências relacionadas a experiências concretas.
+- Experiência institucional no LabVICIA, agrupando projetos de P&D e bolsas de pesquisa, e atuação em QA no LATIM.
+- Seis projetos públicos com filtros por área; o Play Store Scraper aparece em destaque.
+- Formação em Ciência da Computação no IFCE, publicação acadêmica e perfil Lattes.
+- Contato pessoal e acadêmico, GitHub e Lattes.
 
 ## Visualizar localmente
 
@@ -20,9 +28,9 @@ O endereço esperado após a publicação é <https://vctr21.github.io/>.
 
 ## Atualizar conteúdo
 
-- `index.html`: apresentação, projetos, tecnologias e links.
+- `index.html`: apresentação, competências, experiências, projetos, formação e contatos.
 - `styles.css`: cores, tipografia e layouts responsivos.
 - `script.js`: filtros acessíveis de projetos; todos os projetos continuam visíveis sem JavaScript.
 - `assets/favicon.svg`: ícone do site.
 
-Os projetos são uma seleção editorial baseada nos READMEs públicos dos repositórios vinculados. As descrições não são sincronizadas automaticamente com o GitHub. O site usa fontes do Google Fonts com alternativas locais.
+Os projetos são uma seleção editorial baseada nos READMEs públicos dos repositórios vinculados. As experiências profissionais e acadêmicas usam informações confirmadas pelo titular; detalhes pendentes e a base curricular integral não são publicados. As descrições não são sincronizadas automaticamente com o GitHub. Preserve a distinção entre atividades acadêmicas, bolsas de pesquisa e empregos formais ao atualizar o conteúdo. O site usa fontes do Google Fonts com alternativas locais.
